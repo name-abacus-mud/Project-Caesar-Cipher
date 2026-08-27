@@ -1,4 +1,6 @@
-def  caesar_cipher(string, shift_factor)
+# frozen_string_literal: true
+
+def caesar_cipher(string, shift_factor)
   alphabet = ('a'..'z').to_a
   string.chars.map do |char|
     if alphabet.include?(char.downcase)
@@ -11,4 +13,4 @@ def  caesar_cipher(string, shift_factor)
   end.join
 end
 
-puts caesar_cipher("What a string!", 5)
+puts caesar_cipher('What a string!', 5)
